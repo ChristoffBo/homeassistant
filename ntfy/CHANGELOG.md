@@ -1,3 +1,7 @@
+## v2.38.3 (2026-11-28 11:49:06)
+- Update from v2.38.2 to v2.38.3
+- Docker Image: [binwiederhier/ntfy:v2.38.3](https://hub.docker.com/r/binwiederhier/ntfy/tags)
+
 ## v2.38.2 (2026-11-25 05:00:36)
 - Update from v2.38.1 to v2.38.2
 - Docker Image: [binwiederhier/ntfy:v2.38.2](https://hub.docker.com/r/binwiederhier/ntfy/tags)
