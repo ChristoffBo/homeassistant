@@ -1,3 +1,7 @@
+## 2.5.13-slim (2026-12-02 05:00:42)
+- Update from 2.5.12-slim to 2.5.13-slim
+- Docker Image: [louislam/uptime-kuma:2.5.13-slim](https://hub.docker.com/r/louislam/uptime-kuma/tags)
+
 ## 2.5.12-slim (2026-11-19 05:00:59)
 - Update from 2.5.11-slim to 2.5.12-slim
 - Docker Image: [louislam/uptime-kuma:2.5.12-slim](https://hub.docker.com/r/louislam/uptime-kuma/tags)
