@@ -1,3 +1,7 @@
+## 3.2.0 (2026-12-05 05:00:22)
+- Update from 3.1.1 to 3.2.0
+- Docker Image: [gotify/server:3.2.0](https://hub.docker.com/r/gotify/server/tags)
+
 ## 3.1.1 (2026-09-16 05:00:21)
 - Update from 3.1.0 to 3.1.1
 - Docker Image: [gotify/server:3.1.1](https://hub.docker.com/r/gotify/server/tags)
