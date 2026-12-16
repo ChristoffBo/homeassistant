@@ -1,3 +1,7 @@
+## v2.4.0-ls275 (2026-12-16 05:00:18)
+- Update from v2.4.0-ls274 to v2.4.0-ls275
+- Docker Image: [linuxserver/apprise-api:v2.4.0-ls275](https://fleet.linuxserver.io/image?name=)
+
 ## v2.4.0-ls274 (2026-12-07 05:00:15)
 - Update from v2.2.0-ls273 to v2.4.0-ls274
 - Docker Image: [linuxserver/apprise-api:v2.4.0-ls274](https://fleet.linuxserver.io/image?name=)
