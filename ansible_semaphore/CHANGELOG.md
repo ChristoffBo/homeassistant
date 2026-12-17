@@ -1,3 +1,7 @@
+## v2.20.26 (2026-12-17 05:00:12)
+- Update from v2.20.25 to v2.20.26
+- Docker Image: [semaphoreui/semaphore:v2.20.26](https://hub.docker.com/r/semaphoreui/semaphore/tags)
+
 ## v2.20.25 (2026-12-16 05:00:12)
 - Update from v2.20.24 to v2.20.25
 - Docker Image: [semaphoreui/semaphore:v2.20.25](https://hub.docker.com/r/semaphoreui/semaphore/tags)

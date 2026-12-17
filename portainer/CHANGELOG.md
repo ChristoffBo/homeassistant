@@ -1,3 +1,7 @@
+## 2.45.6-alpine (2026-12-17 05:00:37)
+- Update from 2.45.5-alpine to 2.45.6-alpine
+- Docker Image: [portainer/portainer-ce:2.45.6-alpine](https://hub.docker.com/r/portainer/portainer-ce/tags)
+
 ## 2.45.5-alpine (2026-12-10 05:00:40)
 - Update from 2.45.4-alpine to 2.45.5-alpine
 - Docker Image: [portainer/portainer-ce:2.45.5-alpine](https://hub.docker.com/r/portainer/portainer-ce/tags)
