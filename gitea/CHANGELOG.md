@@ -1,3 +1,7 @@
+## 28.5.0 (2026-12-19 05:00:18)
+- Update from 28.4.0 to 28.5.0
+- Docker Image: [ghcr.io/alexbelgium/gitea-{arch}:28.5.0](https://github.com/orgs/alexbelgium/gitea-{arch}/packages)
+
 ## 28.4.0 (2026-11-17 05:00:25)
 - Update from 28.3.0 to 28.4.0
 - Docker Image: [ghcr.io/alexbelgium/gitea-{arch}:28.4.0](https://github.com/orgs/alexbelgium/gitea-{arch}/packages)
