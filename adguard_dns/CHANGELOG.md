@@ -1,3 +1,7 @@
+## v1.0.3 (2026-12-22 05:00:05)
+- Update from v1.0.2 to v1.0.3
+- Docker Image: [adguard/adguardhome:v1.0.3](https://hub.docker.com/r/adguard/adguardhome/tags)
+
 ## v1.0.2 (2026-12-08 05:00:04)
 - Update from v1.0.1 to v1.0.2
 - Docker Image: [adguard/adguardhome:v1.0.2](https://hub.docker.com/r/adguard/adguardhome/tags)
