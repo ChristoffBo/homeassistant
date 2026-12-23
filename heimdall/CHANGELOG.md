@@ -1,3 +1,7 @@
+## v2.8.8-ls378 (2026-12-23 05:00:26)
+- Update from v2.8.7-ls378 to v2.8.8-ls378
+- Docker Image: [linuxserver/heimdall:v2.8.8-ls378](https://fleet.linuxserver.io/image?name=)
+
 ## v2.8.7-ls378 (2026-12-22 05:00:25)
 - Update from v2.8.6-ls378 to v2.8.7-ls378
 - Docker Image: [linuxserver/heimdall:v2.8.7-ls378](https://fleet.linuxserver.io/image?name=)
