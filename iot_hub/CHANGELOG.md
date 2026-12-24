@@ -1,3 +1,14 @@
+## 1.6.2 (2026-12-24)
+- Home Assistant: when the hub and Home Assistant start at the same time (after a power cut), entity IDs taken over from SonoffLAN or the Tuya integration no longer go missing, and they are back within seconds
+- Tuya: one failed cloud call no longer removes a device's entities or its local control; a device no longer gets stuck on the cloud after its address or connection mode changes; a lost Tuya login is no longer retried every few seconds
+- Home Assistant: devices switched together (groups, scenes) switch at the same time, so one that does not answer no longer holds up the rest
+- MQTT link: entities turned off in the settings are removed from Home Assistant
+- Firmware: a failed check waits an hour before the next try, and a finished update is recognised on more devices
+- Web UI: the device panel no longer clears what you are typing, and the page catches up after the hub restarts
+- Libraries updated (Express 5, MQTT, ws)
+- Existing entities and their IDs are unchanged
+- Docker Image: [cbothma/iot-hub:1.6.2](https://hub.docker.com/r/cbothma/iot-hub/tags)
+
 ## 1.6.0 (2026-12-16)
 - More Sonoff types: MINI-1GSP, SWV water valve, S60ZBTPF, Zigbee temperature/humidity (UIID 7062), plus types from the eWeLink protocol: cold/warm and ceiling lights, 3-speed humidifier, GSM switches, energy meters, Matter metering switches, Zigbee plug and smoke sensor
 - Tuya climate (aircons): fan speed, swing, target humidity and heating/cooling state

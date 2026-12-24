@@ -1,6 +1,6 @@
 {
   "name": "IOT Hub",
-  "version": "1.6.0",
+  "version": "1.6.2",
   "slug": "iot_hub",
   "description": "Local control centre for Sonoff (eWeLink) and Tuya / Smart Life devices - LAN first, cloud as backup",
   "url": "https://github.com/ChristoffBo/homeassistant",
